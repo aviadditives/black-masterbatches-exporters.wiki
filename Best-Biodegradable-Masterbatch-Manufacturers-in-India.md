@@ -8,20 +8,30 @@ The influence of plastics on the environment is now a global concern. In respons
 
 **Color**:Green
 
-**Material**:Plastic 
+**Material**:Plastic  
+
 **Is It Recyclable**:Yes
+
 **Density**:1.73-1.93 kg/m3
+
 **Appearance**:Granular form
+
 **Specific Gravity**:23 Degree Celsius
+
 **Melting Point**:155 to 170 Degree Celsius
 
 ## Advantages
-•	Lower raw materials cost, as they are more economic than polymer resins.
-•	Reduction of white master batch requirement.
+•	Lower raw materials cost, as they are more economic than polymer resins
+
+•	Reduction of white master batch requirement
+
 •	Higher stiffness.
-•	Improved weld ability and printability.
-•	Improved anti-blocking properties.
-•	Improved weaving ability.
+•	Improved weld ability and printability
+
+•	Improved anti-blocking properties
+
+•	Improved weaving ability
+
 •	Easier processing
 
 
