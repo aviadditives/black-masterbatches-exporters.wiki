@@ -7,6 +7,7 @@ The influence of plastics on the environment is now a global concern. In respons
 **Usage/Application**:Plastic Industry
 **Color**:Green
 **Material**:Plastic
+
 **Is It Recyclable**:Yes
 **Density**:1.73-1.93 kg/m3
 **Appearance**:Granular form
@@ -23,7 +24,7 @@ The influence of plastics on the environment is now a global concern. In respons
 •	Easier processing
 
 
-** Applications**
+## Applications
 •	Outdoor furniture
 •	Irrigation pipes
 •	Automobile component
