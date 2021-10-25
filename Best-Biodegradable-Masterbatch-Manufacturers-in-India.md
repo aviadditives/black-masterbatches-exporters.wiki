@@ -37,9 +37,14 @@ The influence of plastics on the environment is now a global concern. In respons
 
 ## Applications
 •	Outdoor furniture
+
 •	Irrigation pipes
+
 •	Automobile component
+
+
 •	Crates and Bins
+
 •	Roto-molded tanks
 
 Completely Biodegradable masterbatch is one of our latest products developed by our highly efficient group of Research and Development experts.
